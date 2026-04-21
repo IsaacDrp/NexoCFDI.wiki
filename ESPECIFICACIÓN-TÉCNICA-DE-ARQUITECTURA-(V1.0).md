@@ -7,7 +7,7 @@ mediante un motor híbrido (Reglas + IA) para generar reportes mensuales.
 
 # 2. STACK TECNOLÓGICO (THE STACK)
 -------------------------------
-- Backend: Java 21 (LTS) / Spring Boot 3.3.x
+- Backend: Java 21 (LTS) / Spring Boot 4.x.x
 - Frontend: Angular 17+ (Componentes Standalone)
 - Base de Datos: PostgreSQL 16 (Relacional)
 - Almacenamiento: MinIO (S3 Compatible - On-premise/Docker)
